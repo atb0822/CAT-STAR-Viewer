@@ -1,0 +1,31 @@
+{
+    "_comment": "CAT-STAR 2000 Viewer Client Configuration",
+    "_comment_2": "Edit this file to configure your display client",
+    
+    "server_ip": "localhost",
+    "_server_ip_comment": "IP address of the CAT-STAR 2000 server",
+    
+    "server_port": 3000,
+    "_server_port_comment": "Server port (default: 3000)",
+    
+    "display_mode": "weather",
+    "_display_mode_comment": "Options: main, weather, events, announcements, menu, admin",
+    
+    "fullscreen": true,
+    "_fullscreen_comment": "Launch in fullscreen/kiosk mode (true/false)",
+    
+    "auto_reconnect": true,
+    "_auto_reconnect_comment": "Automatically reconnect if connection lost (future feature)",
+    
+    "reconnect_delay": 10,
+    "_reconnect_delay_comment": "Seconds to wait before reconnecting (future feature)",
+    
+    "window_width": 1920,
+    "_window_width_comment": "Window width when not fullscreen",
+    
+    "window_height": 1080,
+    "_window_height_comment": "Window height when not fullscreen",
+    
+    "browser": "auto",
+    "_browser_comment": "Browser to use: auto, chromium-browser, chromium, google-chrome, firefox, or full path"
+}

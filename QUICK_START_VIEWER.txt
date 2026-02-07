@@ -1,0 +1,192 @@
+================================================================================
+           CAT-STAR 2000 VIEWER CLIENT - QUICK START GUIDE
+================================================================================
+
+5-MINUTE SETUP - WINDOWS
+================================================================================
+
+1. Install Python from python.org (check "Add to PATH")
+2. Extract viewer files to C:\catstar-viewer\
+3. Edit viewer_config.json - set your server IP
+4. Double-click START_VIEWER.bat
+   (Script will check for dependencies and guide you if anything is missing)
+5. To close: Double-click STOP_VIEWER.bat (or press Alt+F4)
+
+DONE! Your display is running.
+
+================================================================================
+
+5-MINUTE SETUP - RASPBERRY PI
+================================================================================
+
+1. Extract files to ~/catstar-viewer/
+2. Run: chmod +x install_autostart.sh && ./install_autostart.sh
+   (Script will automatically install all dependencies)
+3. Edit: nano ~/catstar-viewer/viewer_config.json
+4. Set your server IP and display mode
+5. Run: sudo systemctl start catstar-viewer
+6. To close: ./STOP_VIEWER.sh (or sudo systemctl stop catstar-viewer)
+
+DONE! Display will auto-start on every boot.
+
+Commands:
+  Stop:    sudo systemctl stop catstar-viewer
+  Status:  sudo systemctl status catstar-viewer
+  Logs:    journalctl -u catstar-viewer -f
+
+================================================================================
+
+5-MINUTE SETUP - LINUX
+================================================================================
+
+1. Extract files and run: chmod +x START_VIEWER.sh
+2. Run: ./START_VIEWER.sh
+   (Script will offer to install missing dependencies automatically)
+3. Edit: nano viewer_config.json - set server IP
+4. Run: ./START_VIEWER.sh again to start
+5. To close: ./STOP_VIEWER.sh (or press Ctrl+C)
+
+DONE! Your display is running.
+
+Note: On first run, the script checks for Python3 and Chromium.
+If missing, it will ask permission to install them automatically.
+
+================================================================================
+
+CONFIGURATION FILE (viewer_config.json)
+================================================================================
+
+{
+    "server_ip": "192.168.1.100",    ← CHANGE THIS to your server IP
+    "server_port": 3000,
+    "display_mode": "weather",       ← Change to: weather, events, or announcements
+    "fullscreen": true
+}
+
+================================================================================
+
+DISPLAY MODES
+================================================================================
+
+Set "display_mode" to one of:
+
+  "main"           → Show main root page (index.html)
+  "weather"        → Show weather display (9-screen rotation)
+  "events"         → Show scrolling events calendar
+  "announcements"  → Show announcement slides
+
+================================================================================
+
+TROUBLESHOOTING
+================================================================================
+
+Can't connect to server?
+  → Check server IP in viewer_config.json
+  → Make sure CAT-STAR server is running
+  → Test in browser: http://SERVER_IP:3000
+
+Blank screen?
+  → Wait 10 seconds for page to load
+  → Check server is accessible
+  → Verify firewall isn't blocking port 3000
+
+Browser won't launch?
+  → Install Chromium or Chrome
+  → Check Python is installed: python --version
+
+Auto-start not working? (Raspberry Pi)
+  → Check logs: journalctl -u catstar-viewer -f
+  → Verify service: sudo systemctl status catstar-viewer
+  → Make sure config file has correct server IP
+
+================================================================================
+
+HOW TO CLOSE/STOP THE VIEWER
+================================================================================
+
+WINDOWS:
+--------
+Method 1 (Easy): Double-click STOP_VIEWER.bat
+Method 2: Press Alt+F4 while viewer window is active
+Method 3: Press F11 to exit fullscreen, then close window normally
+
+LINUX:
+------
+Method 1 (Easy): Run ./STOP_VIEWER.sh
+Method 2: Press Ctrl+C in the terminal where viewer is running
+Method 3: Press Alt+F4 to close browser window
+
+RASPBERRY PI (with auto-start):
+-------------------------------
+Method 1 (Easy): Run ./STOP_VIEWER.sh
+Method 2: sudo systemctl stop catstar-viewer
+Method 3: SSH in and run: sudo systemctl stop catstar-viewer
+
+Note: Kiosk mode is designed to prevent accidental closing.
+Use the STOP_VIEWER scripts for the easiest way to close.
+
+================================================================================
+
+MULTIPLE DISPLAYS
+================================================================================
+
+Run different displays on different screens:
+
+Display #1 (Weather):
+  - Set "display_mode": "weather"
+
+Display #2 (Events):
+  - Set "display_mode": "events"
+
+Display #3 (Announcements):
+  - Set "display_mode": "announcements"
+
+All connect to the SAME CAT-STAR 2000 server!
+Manage all content from one central server.
+
+================================================================================
+
+FINDING YOUR SERVER IP ADDRESS
+================================================================================
+
+On the CAT-STAR 2000 server computer:
+
+Windows:
+  Open Command Prompt
+  Type: ipconfig
+  Look for "IPv4 Address"
+
+Linux/Mac:
+  Open Terminal
+  Type: ip addr  (or ifconfig)
+  Look for "inet" address
+
+Or check the CAT-STAR server startup message - it shows all IP addresses.
+
+Example: http://192.168.1.100:3000
+
+Your server IP is: 192.168.1.100
+Use this in viewer_config.json
+
+================================================================================
+
+GETTING HELP
+================================================================================
+
+Full Documentation: VIEWER_README.txt
+
+CAT-STAR 2000 Server: https://github.com/atb0822/CAT-STAR
+
+Common Issues:
+  1. Server not running → Start CAT-STAR server first
+  2. Wrong IP address → Check server startup message
+  3. Firewall blocking → Allow port 3000
+  4. Browser issues → Install Chromium/Chrome
+
+================================================================================
+
+That's it! You're ready to go!
+
+For advanced features and full documentation, see VIEWER_README.txt
+
+================================================================================

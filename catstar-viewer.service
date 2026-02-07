@@ -1,0 +1,17 @@
+[Unit]
+Description=CAT-STAR 2000 Viewer Client
+After=network-online.target graphical.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/catstar-viewer
+Environment="DISPLAY=:0"
+Environment="XAUTHORITY=/home/pi/.Xauthority"
+ExecStart=/usr/bin/python3 /home/pi/catstar-viewer/catstar_viewer.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=graphical.target

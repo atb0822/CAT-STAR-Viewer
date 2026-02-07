@@ -1,0 +1,318 @@
+================================================================================
+               CAT-STAR 2000 VIEWER CLIENT - VERSION 1.3.0
+================================================================================
+
+Release Date: February 7, 2026
+Compatible with: CAT-STAR 2000 Server v1.3.30 and later
+
+================================================================================
+RELEASE NOTES - VERSION 1.3.0
+================================================================================
+
+MAJOR UPDATE - AUTOMATIC DEPENDENCY MANAGEMENT:
+-----------------------------------------------
+
+✓ Cross-Platform Support
+  - Windows 10/11
+  - Linux (Debian, Ubuntu, Fedora, Arch, etc.)
+  - Raspberry Pi OS (Raspberry Pi 3, 4, 5)
+
+✓ Display Modes
+  - Main page (root display)
+  - Weather display (9-screen rotation)
+  - Events calendar (scrolling display)
+  - Announcements (full-screen rotation)
+
+✓ Installation
+  - Simple extraction and configuration
+  - Automatic dependency detection
+  - Automatic dependency installation (Linux/Pi)
+  - One-click startup scripts
+  - One-click stop scripts (STOP_VIEWER)
+  - Raspberry Pi auto-start service
+  - Guided installation (Windows)
+
+✓ Dependency Management (NEW in v1.3.0)
+  - Windows: Automatic checking with guided installation
+  - Linux: Automatic detection and installation (apt-get/dnf/pacman)
+  - Raspberry Pi: Fully automated dependency installation
+  - Supports multiple Linux distributions
+  - Package manager auto-detection
+  - Interactive confirmation prompts
+  - Installation verification
+
+✓ Configuration
+  - JSON configuration file
+  - Server IP and port settings
+  - Display mode selection
+  - Fullscreen/windowed options
+  - Custom browser selection
+
+✓ Browser Support
+  - Automatic browser detection
+  - Chromium (recommended for Raspberry Pi)
+  - Google Chrome
+  - Microsoft Edge
+  - Firefox
+  - Custom browser paths
+
+✓ Kiosk Mode
+  - Fullscreen display
+  - Disabled navigation bars
+  - Disabled info bars
+  - Disabled error dialogs
+  - Professional display mode
+
+✓ Raspberry Pi Features
+  - Auto-start on boot (systemd service)
+  - Optimized for low-power operation
+  - Remote management via SSH
+  - Service management commands
+  - System logging integration
+  - Fully automated setup
+
+✓ Stop/Close Functionality (NEW in v1.3.0)
+  - STOP_VIEWER.bat for Windows
+  - STOP_VIEWER.sh for Linux/Raspberry Pi
+  - Automatic process termination
+  - Browser cleanup
+  - Service management integration
+
+✓ Documentation
+  - Comprehensive README (90+ pages)
+  - Quick Start Guide
+  - Example configurations
+  - Troubleshooting guide
+  - Network setup guide
+  - Dependency installation guide
+  - Close/Stop command reference
+  - Professional display mode
+
+✓ Raspberry Pi Features
+  - Auto-start on boot (systemd service)
+  - Optimized for low-power operation
+  - Remote management via SSH
+  - Service management commands
+  - System logging integration
+
+✓ Documentation
+  - Comprehensive README (70+ pages)
+  - Quick Start Guide
+  - Example configurations
+  - Troubleshooting guide
+  - Network setup guide
+
+================================================================================
+SYSTEM REQUIREMENTS
+================================================================================
+
+MINIMUM:
+--------
+- Python 3.7 or higher
+- Modern web browser (Chromium, Chrome, Firefox, Edge)
+- 512MB RAM
+- 100MB disk space
+- Network connection to CAT-STAR 2000 server
+
+RECOMMENDED:
+------------
+- Python 3.9+
+- Chromium browser
+- 1GB RAM
+- Wired network connection
+- Dedicated display device
+
+RASPBERRY PI:
+-------------
+- Raspberry Pi 3 or newer (Pi 4 recommended)
+- Raspberry Pi OS (Bullseye or newer)
+- 1GB RAM minimum
+- Class 10 SD card (16GB+)
+- Chromium browser (included in OS)
+
+================================================================================
+KNOWN LIMITATIONS
+================================================================================
+
+- Requires active CAT-STAR 2000 server
+- No offline mode
+- No built-in content caching
+- Requires X server on Linux (no pure console mode)
+- No multi-monitor support in single instance
+
+================================================================================
+COMPATIBILITY
+================================================================================
+
+Server Compatibility:
+- CAT-STAR 2000 v1.3.30 ✓
+- CAT-STAR 2000 v1.3.29 ✓
+- CAT-STAR 2000 v1.3.28 ✓
+- Earlier versions: Untested but likely compatible
+
+Browser Compatibility:
+- Chromium 90+ ✓
+- Google Chrome 90+ ✓
+- Microsoft Edge 90+ ✓
+- Firefox 90+ ✓
+
+Platform Compatibility:
+- Windows 10 ✓
+- Windows 11 ✓
+- Ubuntu 20.04+ ✓
+- Debian 11+ ✓
+- Raspberry Pi OS Bullseye+ ✓
+- Fedora 35+ ✓
+- Other Linux: Likely compatible
+
+================================================================================
+INSTALLATION FILES
+================================================================================
+
+Core Files:
+-----------
+catstar_viewer.py          - Main viewer client program
+viewer_config.json         - Configuration file (edit this!)
+START_VIEWER.bat          - Windows launcher
+START_VIEWER.sh           - Linux/Raspberry Pi launcher
+install_autostart.sh      - Raspberry Pi installation script
+catstar-viewer.service    - Systemd service file
+
+Documentation:
+--------------
+VIEWER_README.txt         - Complete documentation
+QUICK_START_VIEWER.txt    - Quick start guide
+EXAMPLE_CONFIGS.txt       - Configuration examples
+VERSION.txt              - This file
+
+Total Size: ~100KB (excluding documentation)
+
+================================================================================
+FUTURE ROADMAP
+================================================================================
+
+Planned Features for v1.1.0:
+-----------------------------
+- Health monitoring and auto-recovery
+- Connection status indicator
+- Automatic server discovery
+- Touchscreen support
+- Screen rotation scheduling
+- Configuration hot-reload
+
+Planned Features for v2.0.0:
+-----------------------------
+- Multiple server support (failover)
+- Built-in content caching
+- Offline mode
+- Remote configuration updates
+- Status API endpoint
+- Multi-monitor support
+
+Community Requested Features:
+------------------------------
+- Mobile device support
+- Web-based configuration interface
+- Docker container version
+- Playlist scheduling
+- Custom CSS theming
+
+================================================================================
+UPGRADING
+================================================================================
+
+From Previous Version:
+- No previous versions exist (this is initial release)
+
+Future Upgrades:
+- Extract new version files
+- Preserve your viewer_config.json
+- Restart viewer or service
+- Check VERSION.txt for compatibility notes
+
+================================================================================
+SUPPORT
+================================================================================
+
+Documentation:
+- See VIEWER_README.txt for complete documentation
+- See QUICK_START_VIEWER.txt for quick setup
+- See EXAMPLE_CONFIGS.txt for configuration examples
+
+CAT-STAR 2000 Server:
+- https://github.com/atb0822/CAT-STAR
+- Server documentation
+- Server support
+
+Troubleshooting:
+- Check VIEWER_README.txt troubleshooting section
+- Verify server connectivity
+- Check configuration file
+- Review system logs
+
+================================================================================
+CREDITS
+================================================================================
+
+CAT-STAR 2000 Viewer Client v1.0.0
+Designed for CAT-STAR 2000 Server by Aaron Boone
+
+Compatible with:
+- CAT-STAR 2000 Server (https://github.com/atb0822/CAT-STAR)
+
+Dependencies:
+- Python 3.7+
+- Chromium/Chrome/Firefox/Edge browser
+
+================================================================================
+LICENSE
+================================================================================
+
+This viewer client is designed for use with CAT-STAR 2000 Server.
+Please refer to the CAT-STAR 2000 Server license for terms of use.
+
+================================================================================
+CHANGELOG
+================================================================================
+
+v1.3.0 (February 7, 2026) - CURRENT RELEASE
+--------------------------------------------
+
+NEW FEATURES:
+✓ Automatic dependency installation (Linux/Raspberry Pi)
+✓ Dependency checking with guided installation (Windows)
+✓ STOP_VIEWER scripts for easy viewer shutdown
+✓ "main" display mode (shows root page)
+✓ Multi-distribution Linux support (Debian, Fedora, Arch)
+✓ Package manager auto-detection (apt-get, dnf, pacman)
+✓ Interactive installation prompts
+✓ Installation verification and error checking
+
+IMPROVEMENTS:
+✓ Enhanced START_VIEWER.bat with dependency checking
+✓ Enhanced START_VIEWER.sh with auto-installation
+✓ Enhanced install_autostart.sh with dependency management
+✓ Comprehensive documentation updates
+✓ Better error messages and user guidance
+✓ Improved cross-platform compatibility
+
+BUG FIXES:
+- None (new release)
+
+KNOWN ISSUES:
+- None reported
+
+v1.0.0 (February 7, 2026) - INITIAL CONCEPT
+--------------------------------------------
+- Internal development version
+- Basic viewer functionality
+- Manual dependency installation required
+
+================================================================================
+
+Thank you for using CAT-STAR 2000 Viewer Client!
+
+For the latest version and updates, check:
+https://github.com/atb0822/CAT-STAR
+
+================================================================================

@@ -1,0 +1,284 @@
+================================================================================
+           EXAMPLE CONFIGURATIONS FOR DIFFERENT SCENARIOS
+================================================================================
+
+Copy one of these configurations to viewer_config.json based on your needs.
+
+================================================================================
+SCENARIO 1: MAIN ROOT PAGE DISPLAY
+================================================================================
+
+{
+    "server_ip": "192.168.1.100",
+    "server_port": 3000,
+    "display_mode": "main",
+    "fullscreen": true,
+    "window_width": 1920,
+    "window_height": 1080,
+    "browser": "auto"
+}
+
+Use for: Main landing page, general information display
+Shows: Root page (index.html) of CAT-STAR 2000 server
+
+================================================================================
+SCENARIO 2: WEATHER DISPLAY (LOBBY/ENTRANCE)
+================================================================================
+
+{
+    "server_ip": "192.168.1.100",
+    "server_port": 3000,
+    "display_mode": "weather",
+    "fullscreen": true,
+    "window_width": 1920,
+    "window_height": 1080,
+    "browser": "auto"
+}
+
+Use for: Public areas, lobbies, entrances, waiting rooms
+Shows: 9-screen weather rotation with current conditions, forecast, radar
+
+================================================================================
+SCENARIO 3: EVENTS CALENDAR (HALLWAY/COMMUNITY BOARD)
+================================================================================
+
+{
+    "server_ip": "192.168.1.100",
+    "server_port": 3000,
+    "display_mode": "events",
+    "fullscreen": true,
+    "window_width": 1920,
+    "window_height": 1080,
+    "browser": "auto"
+}
+
+Use for: Community boards, hallways, meeting rooms
+Shows: Scrolling calendar of upcoming community events
+
+================================================================================
+SCENARIO 4: ANNOUNCEMENTS (WAITING ROOM/INFO SCREEN)
+================================================================================
+
+{
+    "server_ip": "192.168.1.100",
+    "server_port": 3000,
+    "display_mode": "announcements",
+    "fullscreen": true,
+    "window_width": 1920,
+    "window_height": 1080,
+    "browser": "auto"
+}
+
+Use for: Waiting rooms, customer areas, public notices
+Shows: Full-screen rotating announcements and notices
+
+================================================================================
+SCENARIO 5: WINDOWED DISPLAY (TESTING/DEVELOPMENT)
+================================================================================
+
+{
+    "server_ip": "192.168.1.100",
+    "server_port": 3000,
+    "display_mode": "weather",
+    "fullscreen": false,
+    "window_width": 1280,
+    "window_height": 720,
+    "browser": "auto"
+}
+
+Use for: Testing, development, demonstrations
+Shows: Same content in a window instead of fullscreen
+
+================================================================================
+SCENARIO 6: RASPBERRY PI - 1080p DISPLAY
+================================================================================
+
+{
+    "server_ip": "192.168.1.100",
+    "server_port": 3000,
+    "display_mode": "weather",
+    "fullscreen": true,
+    "window_width": 1920,
+    "window_height": 1080,
+    "browser": "chromium-browser"
+}
+
+Use for: Raspberry Pi with 1080p monitor
+Optimized: Chromium browser (lightweight)
+
+================================================================================
+SCENARIO 7: RASPBERRY PI - 720p DISPLAY
+================================================================================
+
+{
+    "server_ip": "192.168.1.100",
+    "server_port": 3000,
+    "display_mode": "events",
+    "fullscreen": true,
+    "window_width": 1280,
+    "window_height": 720,
+    "browser": "chromium-browser"
+}
+
+Use for: Raspberry Pi with smaller/older 720p monitor
+Optimized: Events display (less resource intensive than weather)
+
+================================================================================
+SCENARIO 8: MULTIPLE DISPLAYS - SAME ROOM
+================================================================================
+
+Display #1 - Left Screen (Weather):
+{
+    "server_ip": "192.168.1.100",
+    "server_port": 3000,
+    "display_mode": "weather",
+    "fullscreen": true,
+    "window_width": 1920,
+    "window_height": 1080,
+    "browser": "auto"
+}
+
+Display #2 - Right Screen (Events):
+{
+    "server_ip": "192.168.1.100",
+    "server_port": 3000,
+    "display_mode": "events",
+    "fullscreen": true,
+    "window_width": 1920,
+    "window_height": 1080,
+    "browser": "auto"
+}
+
+Use for: Side-by-side displays in one location
+Setup: Create two folders, different config files in each
+
+================================================================================
+SCENARIO 9: MULTIPLE LOCATIONS - CENTRAL MANAGEMENT
+================================================================================
+
+Location A - City Hall (Weather):
+{
+    "server_ip": "192.168.1.100",
+    "server_port": 3000,
+    "display_mode": "weather",
+    "fullscreen": true,
+    "window_width": 1920,
+    "window_height": 1080,
+    "browser": "auto"
+}
+
+Location B - Library (Events):
+{
+    "server_ip": "192.168.1.100",
+    "server_port": 3000,
+    "display_mode": "events",
+    "fullscreen": true,
+    "window_width": 1920,
+    "window_height": 1080,
+    "browser": "auto"
+}
+
+Location C - Community Center (Announcements):
+{
+    "server_ip": "192.168.1.100",
+    "server_port": 3000,
+    "display_mode": "announcements",
+    "fullscreen": true,
+    "window_width": 1920,
+    "window_height": 1080,
+    "browser": "auto"
+}
+
+Use for: Multiple buildings, all managed from one server
+Note: All locations must be able to access server IP on network
+
+================================================================================
+SCENARIO 10: CUSTOM BROWSER PATH (WINDOWS)
+================================================================================
+
+{
+    "server_ip": "192.168.1.100",
+    "server_port": 3000,
+    "display_mode": "weather",
+    "fullscreen": true,
+    "window_width": 1920,
+    "window_height": 1080,
+    "browser": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+}
+
+Use for: When auto-detection fails or you want specific browser
+Note: Use double backslashes (\\) in Windows paths
+
+================================================================================
+SCENARIO 11: PORTRAIT ORIENTATION DISPLAY
+================================================================================
+
+{
+    "server_ip": "192.168.1.100",
+    "server_port": 3000,
+    "display_mode": "events",
+    "fullscreen": true,
+    "window_width": 1080,
+    "window_height": 1920,
+    "browser": "auto"
+}
+
+Use for: Portrait-oriented displays (vertical)
+Best with: Events or announcements (weather looks better in landscape)
+Setup: Rotate monitor physically, configure display orientation in OS
+
+================================================================================
+TIPS FOR CONFIGURATION
+================================================================================
+
+Server IP Address:
+- Must be accessible from the client device
+- Use local IP (192.168.x.x) for same network
+- Avoid localhost/127.0.0.1 unless server is on same machine
+
+Display Mode Selection:
+- Weather: Most visually impressive, weather data
+- Events: Best for scrolling information, community calendar
+- Announcements: Best for important notices, promotions
+
+Fullscreen:
+- True: Recommended for dedicated displays (kiosk mode)
+- False: Good for testing or dual-purpose computers
+
+Browser:
+- "auto": Recommended, automatically finds best browser
+- Specific browser: Use if auto-detection fails
+- Chromium: Lightest, best for Raspberry Pi
+
+Window Size:
+- Only matters when fullscreen = false
+- Match your monitor resolution for best results
+- Common: 1920x1080, 1280x720, 3840x2160
+
+================================================================================
+NETWORK SETUP TIPS
+================================================================================
+
+Same Building/Network:
+- Use local IP addresses (192.168.x.x or 10.x.x.x)
+- Fast, reliable, no internet dependency
+- Server and clients on same subnet
+
+Different Buildings (VPN):
+- Set up VPN between locations
+- Use VPN IP addresses
+- Requires network administrator
+
+Port Forwarding (Not Recommended):
+- Only if no other option
+- Security risk
+- Better to use VPN
+
+WiFi vs Wired:
+- Wired (Ethernet) preferred for reliability
+- WiFi acceptable for non-critical displays
+- Ensure strong WiFi signal if using wireless
+
+================================================================================
+
+For more information, see VIEWER_README.txt
